@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operação Taiga 2026</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="hud">
+      <h1>Operação Taiga <span>2026</span></h1>
+      <p class="subtitle">Reimaginação 2D com perspectiva 3D do projeto original (2012).</p>
+      <div class="stats">
+        <div><strong>Dificuldade:</strong> <span id="difficultyLabel">Normal</span></div>
+        <div><strong>Vitalidade:</strong> <span id="health">0</span></div>
+        <div><strong>Terroristas capturados:</strong> <span id="captured">0</span>/<span id="totalTargets">0</span></div>
+        <div><strong>Ataques sofridos:</strong> <span id="hits">0</span></div>
+        <div><strong>Pontuação:</strong> <span id="score">0</span></div>
+        <div><strong>Tempo:</strong> <span id="timer">0.0s</span></div>
+      </div>
+      <div class="controls">
+        <h2>Comandos</h2>
+        <ul>
+          <li><kbd>WASD</kbd> / <kbd>↑↓←→</kbd> mover agente</li>
+          <li><kbd>Espaço</kbd> pausar</li>
+          <li><kbd>R</kbd> reiniciar missão</li>
+          <li><kbd>1</kbd> fácil, <kbd>2</kbd> normal, <kbd>3</kbd> difícil</li>
+        </ul>
+      </div>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="game-wrap">
+      <canvas id="game" width="1180" height="760" aria-label="Mapa da Operação Taiga"></canvas>
+    </section>
+  </main>
+
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
